@@ -10,7 +10,7 @@
   `9b60e6457f3b77bf40cd4ba85f63fa423c4e588dd15daa600a70fa08e830d8ac`
 
 ## Limits
-Someone with full control of a phone, or with enough technical knowledge, can get around Afrox. It has been reviewed by its developer, not by an independent auditor.
+Someone with full control of a phone, or with enough technical knowledge, can get around Afrox. The owner can also switch the uninstall lock off in Android's settings. It has been reviewed by its developer, not by an independent auditor.
 
 ## Reporting a problem
 Please do not post details in a public issue. Use **Security > Report a vulnerability** on this repository.
